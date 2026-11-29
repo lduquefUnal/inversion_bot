@@ -17,15 +17,15 @@
   "best_threshold": 0.58,
   "metrics_oos": {
     "threshold": 0.58,
-    "f0.5": 0.1339,
+    "f0.5": 0.1724,
     "win_rate_%": 100.0,
-    "ea_anual_%": 64.1,
-    "pnl_promedio_%": 9.12,
-    "total_trades": 3,
-    "freq_anual": 5.7,
-    "wins": 3,
+    "ea_anual_%": 98.0,
+    "pnl_promedio_%": 9.81,
+    "total_trades": 4,
+    "freq_anual": 7.3,
+    "wins": 4,
     "losses": 0
   },
   "train_samples": 235232,
-  "test_samples": 37484
+  "test_samples": 38708
 }
