@@ -14,18 +14,18 @@
     "GARCH_Regime",
     "Vol_Ratio_20_50"
   ],
-  "best_threshold": 0.58,
+  "best_threshold": 0.6,
   "metrics_oos": {
-    "threshold": 0.58,
+    "threshold": 0.6,
     "f0.5": 0.125,
     "win_rate_%": 60.0,
-    "ea_anual_%": 35.4,
-    "pnl_promedio_%": 3.64,
+    "ea_anual_%": 33.8,
+    "pnl_promedio_%": 3.59,
     "total_trades": 5,
-    "freq_anual": 8.5,
+    "freq_anual": 8.3,
     "wins": 3,
     "losses": 2
   },
   "train_samples": 235232,
-  "test_samples": 42159
+  "test_samples": 43678
 }
