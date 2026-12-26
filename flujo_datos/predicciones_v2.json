@@ -1,7 +1,7 @@
 {
   "modelo_version": "V4.0_Tactical",
-  "fecha_inferencia": "2026-12-25 19:16:39",
-  "fecha_ultimo_ohlcv": "2026-12-25",
+  "fecha_inferencia": "2026-12-26 01:02:04",
+  "fecha_ultimo_ohlcv": "2026-12-26",
   "staleness_dias": 0,
   "staleness_warning": null,
   "total_analizados": 440,
@@ -48,7 +48,7 @@
       "FCF": "$103.14M",
       "PE_Ratio": 32.47761,
       "Beta": 1.474,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -92,7 +92,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -136,7 +136,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -180,7 +180,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -224,7 +224,7 @@
       "FCF": "$5.14B",
       "PE_Ratio": 15.391756,
       "Beta": 1.509,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -268,7 +268,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -312,7 +312,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -356,7 +356,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -400,51 +400,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
       "Ticker": "AVAX-USD",
       "Nombre": "AVAX-USD",
       "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 5.9,
+      "Precio_Actual": 5.91,
       "Probabilidad_Exito_%": 45.7,
       "Veredicto_V2": "HOLD",
       "Veredicto": "HOLD",
       "Emoji": "⏳",
       "Position_Sizing_Kelly_%": 9.3,
-      "Take_Profit_%": 8.83,
+      "Take_Profit_%": 8.57,
       "Take_Profit_$": 6.42,
-      "Stop_Loss_%": 4.41,
-      "Stop_Loss_ATR_$": 5.64,
+      "Stop_Loss_%": 4.28,
+      "Stop_Loss_ATR_$": 5.66,
       "TP_ATR": 2.0,
       "Limite_Dias": 11,
       "Umbral_Optimo_%": 60.0,
       "Score_Streak": 0,
       "Score_RSI_3": 44.2,
-      "CMF_20": -0.062,
+      "CMF_20": -0.039,
       "Gatillo_Precio": "Confirmado",
       "Trii_Estado": "EN_SEGUIMIENTO",
       "Trii_TP_USD": 6.42,
-      "Trii_SL_USD": 5.64,
+      "Trii_SL_USD": 5.66,
       "Trii_TimeStop_Dias": 4,
       "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -50.8,
-      "Dist_SMA50_%": -9.8,
-      "Drawdown_10W_%": -34.3,
-      "Drawdown_5W_%": -12.0,
+      "Drawdown_52W_%": -50.6,
+      "Dist_SMA50_%": -9.6,
+      "Drawdown_10W_%": -34.1,
+      "Drawdown_5W_%": -11.7,
       "Beta_60D": 0.61,
-      "Kalman_Slope": 0.0736,
-      "GARCH_Regime": 0.71,
-      "RSI_2D": 63.5,
-      "RSI_14D": 56.4,
-      "ATR_%": 4.41,
-      "Dist_SMA200_%": -21.4,
+      "Kalman_Slope": 0.127,
+      "GARCH_Regime": 0.7,
+      "RSI_2D": 68.2,
+      "RSI_14D": 56.9,
+      "ATR_%": 4.28,
+      "Dist_SMA200_%": -21.2,
       "Tendencia_Sana": 0,
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -488,7 +488,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -532,7 +532,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -576,7 +576,7 @@
       "FCF": "$1.36B",
       "PE_Ratio": 9.069518,
       "Beta": 1.618,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -620,7 +620,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -664,51 +664,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "INJ-USD",
-      "Nombre": "INJ-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 5.18,
-      "Probabilidad_Exito_%": 43.9,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 7.9,
-      "Take_Profit_%": 10.96,
-      "Take_Profit_$": 5.75,
-      "Stop_Loss_%": 5.48,
-      "Stop_Loss_ATR_$": 4.9,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 35.1,
-      "CMF_20": 0.018,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 5.75,
-      "Trii_SL_USD": 4.9,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -44.7,
-      "Dist_SMA50_%": -14.1,
-      "Drawdown_10W_%": -39.1,
-      "Drawdown_5W_%": -19.6,
-      "Beta_60D": 0.83,
-      "Kalman_Slope": 1.0522,
-      "GARCH_Regime": 0.68,
-      "RSI_2D": 90.5,
-      "RSI_14D": 56.9,
-      "ATR_%": 5.48,
-      "Dist_SMA200_%": -12.8,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -752,7 +708,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -796,7 +752,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -840,7 +796,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -884,7 +840,7 @@
       "FCF": "$806.50M",
       "PE_Ratio": 31.811417,
       "Beta": 2.437,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -928,7 +884,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -972,7 +928,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1016,7 +972,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "INJ-USD",
+      "Nombre": "INJ-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 5.27,
+      "Probabilidad_Exito_%": 42.8,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 7.1,
+      "Take_Profit_%": 10.57,
+      "Take_Profit_$": 5.83,
+      "Stop_Loss_%": 5.29,
+      "Stop_Loss_ATR_$": 4.99,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 31.6,
+      "CMF_20": 0.034,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 5.83,
+      "Trii_SL_USD": 4.99,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -43.8,
+      "Dist_SMA50_%": -12.6,
+      "Drawdown_10W_%": -38.0,
+      "Drawdown_5W_%": -18.2,
+      "Beta_60D": 0.83,
+      "Kalman_Slope": 1.4006,
+      "GARCH_Regime": 0.67,
+      "RSI_2D": 100.0,
+      "RSI_14D": 59.4,
+      "ATR_%": 5.29,
+      "Dist_SMA200_%": -11.3,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1060,7 +1060,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1104,7 +1104,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1148,7 +1148,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1192,7 +1192,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1236,7 +1236,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1280,7 +1280,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1324,7 +1324,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1368,7 +1368,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1412,7 +1412,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1456,7 +1456,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1500,7 +1500,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "ADA-USD",
+      "Nombre": "ADA-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 0.13,
+      "Probabilidad_Exito_%": 41.7,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 6.3,
+      "Take_Profit_%": 9.65,
+      "Take_Profit_$": 0.14,
+      "Stop_Loss_%": 4.82,
+      "Stop_Loss_ATR_$": 0.12,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 51.3,
+      "CMF_20": -0.005,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 0.14,
+      "Trii_SL_USD": 0.12,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -54.8,
+      "Dist_SMA50_%": -8.8,
+      "Drawdown_10W_%": -31.1,
+      "Drawdown_5W_%": -14.3,
+      "Beta_60D": 0.59,
+      "Kalman_Slope": 0.1127,
+      "GARCH_Regime": 0.87,
+      "RSI_2D": 81.2,
+      "RSI_14D": 55.8,
+      "ATR_%": 4.82,
+      "Dist_SMA200_%": -28.9,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1544,7 +1588,7 @@
       "FCF": "$776.10M",
       "PE_Ratio": 14.443037,
       "Beta": 2.221,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1588,7 +1632,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "LINK-USD",
+      "Nombre": "LINK-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 7.96,
+      "Probabilidad_Exito_%": 41.2,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 5.9,
+      "Take_Profit_%": 8.84,
+      "Take_Profit_$": 8.66,
+      "Stop_Loss_%": 4.42,
+      "Stop_Loss_ATR_$": 7.61,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 2,
+      "Score_RSI_3": 75.6,
+      "CMF_20": -0.002,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 8.66,
+      "Trii_SL_USD": 7.61,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -49.5,
+      "Dist_SMA50_%": -6.9,
+      "Drawdown_10W_%": -27.7,
+      "Drawdown_5W_%": -15.7,
+      "Beta_60D": 0.61,
+      "Kalman_Slope": 0.4528,
+      "GARCH_Regime": 0.81,
+      "RSI_2D": 100.0,
+      "RSI_14D": 65.4,
+      "ATR_%": 4.42,
+      "Dist_SMA200_%": -19.3,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1632,7 +1720,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1676,7 +1764,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1720,7 +1808,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1764,7 +1852,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1808,7 +1896,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1852,7 +1940,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "SOL-USD",
+      "Nombre": "SOL-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 61.17,
+      "Probabilidad_Exito_%": 40.1,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 5.1,
+      "Take_Profit_%": 9.08,
+      "Take_Profit_$": 66.72,
+      "Stop_Loss_%": 4.54,
+      "Stop_Loss_ATR_$": 58.39,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 85.1,
+      "CMF_20": -0.079,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 66.72,
+      "Trii_SL_USD": 58.39,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -50.9,
+      "Dist_SMA50_%": -9.8,
+      "Drawdown_10W_%": -33.0,
+      "Drawdown_5W_%": -17.3,
+      "Beta_60D": 0.61,
+      "Kalman_Slope": 0.8377,
+      "GARCH_Regime": 0.85,
+      "RSI_2D": 96.0,
+      "RSI_14D": 60.7,
+      "ATR_%": 4.54,
+      "Dist_SMA200_%": -28.0,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1896,7 +2028,7 @@
       "FCF": "$2.32B",
       "PE_Ratio": 3.7051852,
       "Beta": 0.934,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -1940,51 +2072,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
-      "Ticker": "SOL-USD",
-      "Nombre": "SOL-USD",
+      "Ticker": "DOT-USD",
+      "Nombre": "DOT-USD",
       "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 60.9,
-      "Probabilidad_Exito_%": 40.0,
+      "Precio_Actual": 0.56,
+      "Probabilidad_Exito_%": 39.9,
       "Veredicto_V2": "HOLD",
       "Veredicto": "HOLD",
       "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 5.0,
-      "Take_Profit_%": 9.48,
-      "Take_Profit_$": 66.67,
-      "Stop_Loss_%": 4.74,
-      "Stop_Loss_ATR_$": 58.01,
+      "Position_Sizing_Kelly_%": 4.9,
+      "Take_Profit_%": 10.93,
+      "Take_Profit_$": 0.62,
+      "Stop_Loss_%": 5.47,
+      "Stop_Loss_ATR_$": 0.53,
       "TP_ATR": 2.0,
       "Limite_Dias": 11,
       "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 79.9,
-      "CMF_20": -0.094,
+      "Score_Streak": 1,
+      "Score_RSI_3": 15.6,
+      "CMF_20": -0.014,
       "Gatillo_Precio": "Confirmado",
       "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 66.67,
-      "Trii_SL_USD": 58.01,
+      "Trii_TP_USD": 0.62,
+      "Trii_SL_USD": 0.53,
       "Trii_TimeStop_Dias": 4,
       "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -51.1,
-      "Dist_SMA50_%": -10.2,
-      "Drawdown_10W_%": -33.3,
-      "Drawdown_5W_%": -17.6,
-      "Beta_60D": 0.61,
-      "Kalman_Slope": 0.7466,
-      "GARCH_Regime": 0.86,
-      "RSI_2D": 85.5,
-      "RSI_14D": 59.8,
-      "ATR_%": 4.74,
-      "Dist_SMA200_%": -28.3,
+      "Drawdown_52W_%": -61.0,
+      "Dist_SMA50_%": -13.8,
+      "Drawdown_10W_%": -40.8,
+      "Drawdown_5W_%": -18.1,
+      "Beta_60D": 0.69,
+      "Kalman_Slope": -0.4598,
+      "GARCH_Regime": 0.85,
+      "RSI_2D": 40.1,
+      "RSI_14D": 54.8,
+      "ATR_%": 5.47,
+      "Dist_SMA200_%": -36.5,
       "Tendencia_Sana": 0,
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2028,7 +2160,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2072,7 +2204,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2116,7 +2248,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2160,7 +2292,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2204,7 +2336,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2248,7 +2380,7 @@
       "FCF": "$115.58B",
       "PE_Ratio": 3.9186602,
       "Beta": -0.188,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2292,7 +2424,7 @@
       "FCF": "$2.73B",
       "PE_Ratio": 12.65459,
       "Beta": 2.37,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2336,7 +2468,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2380,7 +2512,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2424,7 +2556,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "XRP-USD",
+      "Nombre": "XRP-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 0.82,
+      "Probabilidad_Exito_%": 38.9,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 4.2,
+      "Take_Profit_%": 8.17,
+      "Take_Profit_$": 0.89,
+      "Stop_Loss_%": 4.08,
+      "Stop_Loss_ATR_$": 0.79,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 8.9,
+      "CMF_20": 0.058,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 0.89,
+      "Trii_SL_USD": 0.79,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -51.5,
+      "Dist_SMA50_%": -8.2,
+      "Drawdown_10W_%": -33.1,
+      "Drawdown_5W_%": -15.1,
+      "Beta_60D": 0.57,
+      "Kalman_Slope": 1.3836,
+      "GARCH_Regime": 0.82,
+      "RSI_2D": 100.0,
+      "RSI_14D": 58.9,
+      "ATR_%": 4.08,
+      "Dist_SMA200_%": -29.3,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2468,7 +2644,7 @@
       "FCF": "$9.11B",
       "PE_Ratio": 12.981103,
       "Beta": 1.728,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2512,7 +2688,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2556,7 +2732,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2600,51 +2776,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "FET-USD",
-      "Nombre": "FET-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 0.08,
-      "Probabilidad_Exito_%": 38.6,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 3.9,
-      "Take_Profit_%": 14.73,
-      "Take_Profit_$": 0.09,
-      "Stop_Loss_%": 7.37,
-      "Stop_Loss_ATR_$": 0.07,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 1,
-      "Score_RSI_3": 86.9,
-      "CMF_20": -0.284,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 0.09,
-      "Trii_SL_USD": 0.07,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -72.0,
-      "Dist_SMA50_%": -26.3,
-      "Drawdown_10W_%": -47.7,
-      "Drawdown_5W_%": -35.8,
-      "Beta_60D": 0.81,
-      "Kalman_Slope": -0.5982,
-      "GARCH_Regime": 0.95,
-      "RSI_2D": 44.8,
-      "RSI_14D": 43.0,
-      "ATR_%": 7.37,
-      "Dist_SMA200_%": -49.2,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2688,7 +2820,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2732,7 +2864,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2776,7 +2908,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2820,7 +2952,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2864,7 +2996,7 @@
       "FCF": "N/A",
       "PE_Ratio": 17.279127,
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2908,7 +3040,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2952,7 +3084,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -2996,7 +3128,7 @@
       "FCF": "$2.00B",
       "PE_Ratio": 402.125,
       "Beta": 1.211,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3040,7 +3172,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3084,7 +3216,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3128,7 +3260,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3172,7 +3304,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3216,7 +3348,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3260,7 +3392,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3304,51 +3436,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "XRP-USD",
-      "Nombre": "XRP-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 0.81,
-      "Probabilidad_Exito_%": 37.6,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 3.2,
-      "Take_Profit_%": 8.48,
-      "Take_Profit_$": 0.88,
-      "Stop_Loss_%": 4.24,
-      "Stop_Loss_ATR_$": 0.78,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 7.1,
-      "CMF_20": 0.034,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 0.88,
-      "Trii_SL_USD": 0.78,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -51.6,
-      "Dist_SMA50_%": -8.4,
-      "Drawdown_10W_%": -33.3,
-      "Drawdown_5W_%": -15.3,
-      "Beta_60D": 0.57,
-      "Kalman_Slope": 1.3234,
-      "GARCH_Regime": 0.83,
-      "RSI_2D": 100.0,
-      "RSI_14D": 58.5,
-      "ATR_%": 4.24,
-      "Dist_SMA200_%": -29.5,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3392,51 +3480,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "LINK-USD",
-      "Nombre": "LINK-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 7.83,
-      "Probabilidad_Exito_%": 37.3,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 3.0,
-      "Take_Profit_%": 9.41,
-      "Take_Profit_$": 8.57,
-      "Stop_Loss_%": 4.71,
-      "Stop_Loss_ATR_$": 7.46,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 39.8,
-      "CMF_20": -0.05,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 8.57,
-      "Trii_SL_USD": 7.46,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -50.3,
-      "Dist_SMA50_%": -8.4,
-      "Drawdown_10W_%": -28.9,
-      "Drawdown_5W_%": -17.0,
-      "Beta_60D": 0.61,
-      "Kalman_Slope": 0.1061,
-      "GARCH_Regime": 0.82,
-      "RSI_2D": 67.6,
-      "RSI_14D": 62.1,
-      "ATR_%": 4.71,
-      "Dist_SMA200_%": -20.6,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3480,7 +3524,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3524,51 +3568,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "ADA-USD",
-      "Nombre": "ADA-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 0.13,
-      "Probabilidad_Exito_%": 37.1,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 2.8,
-      "Take_Profit_%": 10.14,
-      "Take_Profit_$": 0.14,
-      "Stop_Loss_%": 5.07,
-      "Stop_Loss_ATR_$": 0.12,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 38.5,
-      "CMF_20": -0.049,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 0.14,
-      "Trii_SL_USD": 0.12,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -55.1,
-      "Dist_SMA50_%": -9.5,
-      "Drawdown_10W_%": -31.6,
-      "Drawdown_5W_%": -15.0,
-      "Beta_60D": 0.59,
-      "Kalman_Slope": -0.051,
-      "GARCH_Regime": 0.88,
-      "RSI_2D": 66.9,
-      "RSI_14D": 54.6,
-      "ATR_%": 5.07,
-      "Dist_SMA200_%": -29.5,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3612,51 +3612,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "DOT-USD",
-      "Nombre": "DOT-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 0.56,
-      "Probabilidad_Exito_%": 37.0,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 2.7,
-      "Take_Profit_%": 11.55,
-      "Take_Profit_$": 0.62,
-      "Stop_Loss_%": 5.78,
-      "Stop_Loss_ATR_$": 0.53,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 0.0,
-      "CMF_20": -0.049,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 0.62,
-      "Trii_SL_USD": 0.53,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -61.3,
-      "Dist_SMA50_%": -14.4,
-      "Drawdown_10W_%": -41.2,
-      "Drawdown_5W_%": -18.6,
-      "Beta_60D": 0.69,
-      "Kalman_Slope": -0.5983,
-      "GARCH_Regime": 0.87,
-      "RSI_2D": 9.4,
-      "RSI_14D": 53.6,
-      "ATR_%": 5.78,
-      "Dist_SMA200_%": -36.9,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3700,7 +3656,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3744,7 +3700,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3788,7 +3744,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3832,7 +3788,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3876,7 +3832,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3920,7 +3876,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -3964,7 +3920,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4008,51 +3964,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "BNB-USD",
-      "Nombre": "BNB-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 464.84,
-      "Probabilidad_Exito_%": 36.1,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 2.1,
-      "Take_Profit_%": 7.2,
-      "Take_Profit_$": 498.31,
-      "Stop_Loss_%": 3.6,
-      "Stop_Loss_ATR_$": 448.11,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 0.0,
-      "CMF_20": 0.062,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 498.31,
-      "Trii_SL_USD": 448.11,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -42.5,
-      "Dist_SMA50_%": -12.2,
-      "Drawdown_10W_%": -33.7,
-      "Drawdown_5W_%": -18.7,
-      "Beta_60D": 0.57,
-      "Kalman_Slope": 0.7699,
-      "GARCH_Regime": 0.74,
-      "RSI_2D": 100.0,
-      "RSI_14D": 59.7,
-      "ATR_%": 3.6,
-      "Dist_SMA200_%": -26.0,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4096,7 +4008,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4140,7 +4052,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4184,51 +4096,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
-      "Ticker": "ETH-USD",
-      "Nombre": "Ethereum USD",
+      "Ticker": "BNB-USD",
+      "Nombre": "BNB-USD",
       "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 1572.93,
+      "Precio_Actual": 466.8,
       "Probabilidad_Exito_%": 35.8,
       "Veredicto_V2": "HOLD",
       "Veredicto": "HOLD",
       "Emoji": "⏳",
       "Position_Sizing_Kelly_%": 1.9,
-      "Take_Profit_%": 10.95,
-      "Take_Profit_$": 1745.17,
-      "Stop_Loss_%": 5.47,
-      "Stop_Loss_ATR_$": 1486.89,
+      "Take_Profit_%": 6.92,
+      "Take_Profit_$": 499.1,
+      "Stop_Loss_%": 3.46,
+      "Stop_Loss_ATR_$": 450.65,
       "TP_ATR": 2.0,
       "Limite_Dias": 11,
       "Umbral_Optimo_%": 60.0,
       "Score_Streak": 0,
-      "Score_RSI_3": 24.6,
-      "CMF_20": -0.004,
+      "Score_RSI_3": 0.0,
+      "CMF_20": 0.091,
       "Gatillo_Precio": "Confirmado",
       "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 1745.17,
-      "Trii_SL_USD": 1486.89,
+      "Trii_TP_USD": 499.1,
+      "Trii_SL_USD": 450.65,
       "Trii_TimeStop_Dias": 4,
       "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -43.9,
-      "Dist_SMA50_%": -5.4,
-      "Drawdown_10W_%": -30.1,
-      "Drawdown_5W_%": -8.7,
-      "Beta_60D": 0.59,
-      "Kalman_Slope": 0.7323,
-      "GARCH_Regime": 0.99,
+      "Drawdown_52W_%": -42.3,
+      "Dist_SMA50_%": -11.8,
+      "Drawdown_10W_%": -33.4,
+      "Drawdown_5W_%": -18.3,
+      "Beta_60D": 0.57,
+      "Kalman_Slope": 0.8568,
+      "GARCH_Regime": 0.72,
       "RSI_2D": 100.0,
-      "RSI_14D": 61.4,
-      "ATR_%": 5.47,
-      "Dist_SMA200_%": -22.7,
+      "RSI_14D": 60.5,
+      "ATR_%": 3.46,
+      "Dist_SMA200_%": -25.7,
       "Tendencia_Sana": 0,
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4272,51 +4184,7 @@
       "FCF": "$1.08B",
       "PE_Ratio": 21.231325,
       "Beta": 1.506,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "LDO-USD",
-      "Nombre": "LDO-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 0.22,
-      "Probabilidad_Exito_%": 35.7,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 1.8,
-      "Take_Profit_%": 12.21,
-      "Take_Profit_$": 0.25,
-      "Stop_Loss_%": 6.1,
-      "Stop_Loss_ATR_$": 0.21,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 6.2,
-      "CMF_20": -0.004,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 0.25,
-      "Trii_SL_USD": 0.21,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -56.9,
-      "Dist_SMA50_%": -8.5,
-      "Drawdown_10W_%": -35.4,
-      "Drawdown_5W_%": -12.0,
-      "Beta_60D": 0.76,
-      "Kalman_Slope": 0.653,
-      "GARCH_Regime": 1.0,
-      "RSI_2D": 61.1,
-      "RSI_14D": 63.6,
-      "ATR_%": 6.1,
-      "Dist_SMA200_%": -32.8,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4360,7 +4228,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4404,7 +4272,51 @@
       "FCF": "$2.35B",
       "PE_Ratio": 13.826495,
       "Beta": 1.423,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "BTC-USD",
+      "Nombre": "Bitcoin USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 49844.16,
+      "Probabilidad_Exito_%": 35.4,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 1.6,
+      "Take_Profit_%": 9.02,
+      "Take_Profit_$": 54340.1,
+      "Stop_Loss_%": 4.51,
+      "Stop_Loss_ATR_$": 47596.19,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 0.2,
+      "CMF_20": 0.089,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 54340.1,
+      "Trii_SL_USD": 47596.19,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -42.9,
+      "Dist_SMA50_%": -11.9,
+      "Drawdown_10W_%": -34.7,
+      "Drawdown_5W_%": -18.8,
+      "Beta_60D": 0.58,
+      "Kalman_Slope": 1.709,
+      "GARCH_Regime": 0.87,
+      "RSI_2D": 100.0,
+      "RSI_14D": 59.0,
+      "ATR_%": 4.51,
+      "Dist_SMA200_%": -27.2,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4448,7 +4360,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4492,7 +4404,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "LDO-USD",
+      "Nombre": "LDO-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 0.22,
+      "Probabilidad_Exito_%": 35.4,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 1.5,
+      "Take_Profit_%": 11.44,
+      "Take_Profit_$": 0.25,
+      "Stop_Loss_%": 5.72,
+      "Stop_Loss_ATR_$": 0.21,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 6.0,
+      "CMF_20": 0.046,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 0.25,
+      "Trii_SL_USD": 0.21,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -56.3,
+      "Dist_SMA50_%": -7.2,
+      "Drawdown_10W_%": -34.4,
+      "Drawdown_5W_%": -10.7,
+      "Beta_60D": 0.76,
+      "Kalman_Slope": 0.9445,
+      "GARCH_Regime": 0.99,
+      "RSI_2D": 100.0,
+      "RSI_14D": 65.5,
+      "ATR_%": 5.72,
+      "Dist_SMA200_%": -31.8,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4536,7 +4492,7 @@
       "FCF": "$-3.24B",
       "PE_Ratio": 3.822506,
       "Beta": 3.713,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4580,7 +4536,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4624,7 +4580,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4668,7 +4624,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4712,7 +4668,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4756,7 +4712,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4800,7 +4756,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4844,7 +4800,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4888,7 +4844,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4932,7 +4888,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "FET-USD",
+      "Nombre": "FET-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 0.08,
+      "Probabilidad_Exito_%": 34.3,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 0.7,
+      "Take_Profit_%": 14.13,
+      "Take_Profit_$": 0.09,
+      "Stop_Loss_%": 7.06,
+      "Stop_Loss_ATR_$": 0.07,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 1,
+      "Score_RSI_3": 41.1,
+      "CMF_20": -0.272,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 0.09,
+      "Trii_SL_USD": 0.07,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -71.5,
+      "Dist_SMA50_%": -25.1,
+      "Drawdown_10W_%": -46.8,
+      "Drawdown_5W_%": -34.7,
+      "Beta_60D": 0.81,
+      "Kalman_Slope": -0.2427,
+      "GARCH_Regime": 0.95,
+      "RSI_2D": 100.0,
+      "RSI_14D": 44.7,
+      "ATR_%": 7.06,
+      "Dist_SMA200_%": -48.4,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -4976,7 +4976,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5020,7 +5020,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5064,7 +5064,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5108,7 +5108,51 @@
       "FCF": "N/A",
       "PE_Ratio": 17.755417,
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "ETH-USD",
+      "Nombre": "Ethereum USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 1586.4,
+      "Probabilidad_Exito_%": 33.8,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 0.3,
+      "Take_Profit_%": 10.51,
+      "Take_Profit_$": 1753.13,
+      "Stop_Loss_%": 5.26,
+      "Stop_Loss_ATR_$": 1502.96,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 19.3,
+      "CMF_20": 0.038,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 1753.13,
+      "Trii_SL_USD": 1502.96,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -43.5,
+      "Dist_SMA50_%": -4.6,
+      "Drawdown_10W_%": -29.5,
+      "Drawdown_5W_%": -7.9,
+      "Beta_60D": 0.59,
+      "Kalman_Slope": 0.909,
+      "GARCH_Regime": 0.97,
+      "RSI_2D": 100.0,
+      "RSI_14D": 62.4,
+      "ATR_%": 5.26,
+      "Dist_SMA200_%": -22.1,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5152,7 +5196,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5196,7 +5240,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5240,7 +5284,7 @@
       "FCF": "$2.65B",
       "PE_Ratio": 139.7047,
       "Beta": 1.637,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5284,7 +5328,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5328,51 +5372,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
-      "Ticker": "BTC-USD",
-      "Nombre": "Bitcoin USD",
+      "Ticker": "TIA-USD",
+      "Nombre": "TIA-USD",
       "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 49385.17,
+      "Precio_Actual": 0.25,
       "Probabilidad_Exito_%": 33.1,
       "Veredicto_V2": "HOLD",
       "Veredicto": "HOLD",
       "Emoji": "⏳",
       "Position_Sizing_Kelly_%": 0.0,
-      "Take_Profit_%": 9.32,
-      "Take_Profit_$": 53987.87,
-      "Stop_Loss_%": 4.66,
-      "Stop_Loss_ATR_$": 47083.82,
+      "Take_Profit_%": 13.25,
+      "Take_Profit_$": 0.28,
+      "Stop_Loss_%": 6.63,
+      "Stop_Loss_ATR_$": 0.23,
       "TP_ATR": 2.0,
       "Limite_Dias": 11,
       "Umbral_Optimo_%": 60.0,
       "Score_Streak": 0,
-      "Score_RSI_3": 0.1,
-      "CMF_20": 0.039,
+      "Score_RSI_3": 42.2,
+      "CMF_20": -0.072,
       "Gatillo_Precio": "Confirmado",
       "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 53987.87,
-      "Trii_SL_USD": 47083.82,
+      "Trii_TP_USD": 0.28,
+      "Trii_SL_USD": 0.23,
       "Trii_TimeStop_Dias": 4,
       "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -43.5,
-      "Dist_SMA50_%": -12.7,
-      "Drawdown_10W_%": -35.3,
-      "Drawdown_5W_%": -19.6,
-      "Beta_60D": 0.58,
-      "Kalman_Slope": 1.5216,
+      "Drawdown_52W_%": -66.9,
+      "Dist_SMA50_%": -18.4,
+      "Drawdown_10W_%": -43.9,
+      "Drawdown_5W_%": -27.2,
+      "Beta_60D": 0.85,
+      "Kalman_Slope": 0.8461,
       "GARCH_Regime": 0.88,
       "RSI_2D": 100.0,
-      "RSI_14D": 57.8,
-      "ATR_%": 4.66,
-      "Dist_SMA200_%": -27.8,
+      "RSI_14D": 55.4,
+      "ATR_%": 6.63,
+      "Dist_SMA200_%": -34.2,
       "Tendencia_Sana": 0,
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5416,7 +5460,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5460,51 +5504,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "TIA-USD",
-      "Nombre": "TIA-USD",
-      "Categoria": "Cuchillos Cayendo",
-      "Precio_Actual": 0.25,
-      "Probabilidad_Exito_%": 32.7,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 0.0,
-      "Take_Profit_%": 13.57,
-      "Take_Profit_$": 0.28,
-      "Stop_Loss_%": 6.78,
-      "Stop_Loss_ATR_$": 0.23,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 40.9,
-      "CMF_20": -0.068,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 0.28,
-      "Trii_SL_USD": 0.23,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -67.7,
-      "Dist_SMA50_%": -20.3,
-      "Drawdown_10W_%": -45.2,
-      "Drawdown_5W_%": -28.9,
-      "Beta_60D": 0.84,
-      "Kalman_Slope": 0.3468,
-      "GARCH_Regime": 0.89,
-      "RSI_2D": 100.0,
-      "RSI_14D": 52.6,
-      "ATR_%": 6.78,
-      "Dist_SMA200_%": -35.7,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5548,7 +5548,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5592,7 +5592,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5636,7 +5636,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5680,7 +5680,7 @@
       "FCF": "N/A",
       "PE_Ratio": 5.903833,
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5724,7 +5724,7 @@
       "FCF": "$5.21B",
       "PE_Ratio": 432.43954,
       "Beta": 1.713,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5768,7 +5768,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5812,7 +5812,7 @@
       "FCF": "$44.96B",
       "PE_Ratio": 11.700934,
       "Beta": 1.857,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5856,7 +5856,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5900,7 +5900,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5944,7 +5944,7 @@
       "FCF": "$439.61M",
       "PE_Ratio": 18.938774,
       "Beta": 1.064,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -5988,7 +5988,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6032,7 +6032,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6076,7 +6076,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6120,7 +6120,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6164,7 +6164,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6208,7 +6208,7 @@
       "FCF": "$13860.75B",
       "PE_Ratio": 5.5515695,
       "Beta": -0.05,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6252,7 +6252,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6296,7 +6296,7 @@
       "FCF": "$1.07B",
       "PE_Ratio": 8.503979,
       "Beta": 0.843,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6340,7 +6340,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6384,7 +6384,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6428,7 +6428,7 @@
       "FCF": "$47.33B",
       "PE_Ratio": 6.8572073,
       "Beta": 2.46,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6472,7 +6472,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6516,7 +6516,7 @@
       "FCF": "$-166.85B",
       "PE_Ratio": 31.202019,
       "Beta": 1.548,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6560,7 +6560,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6604,7 +6604,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6648,7 +6648,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6692,7 +6692,7 @@
       "FCF": "N/A",
       "PE_Ratio": 11.455938,
       "Beta": 1.394,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6736,7 +6736,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6780,7 +6780,7 @@
       "FCF": "$11.83B",
       "PE_Ratio": 9.341464,
       "Beta": 0.603,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6824,7 +6824,7 @@
       "FCF": "$3.20B",
       "PE_Ratio": 33.813763,
       "Beta": 1.031,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6868,7 +6868,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6912,7 +6912,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -6956,7 +6956,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7000,7 +7000,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7044,7 +7044,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7088,7 +7088,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7132,7 +7132,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7176,7 +7176,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7220,7 +7220,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7264,7 +7264,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7308,7 +7308,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7352,7 +7352,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7396,7 +7396,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7440,7 +7440,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7484,7 +7484,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7528,7 +7528,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7572,7 +7572,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7616,7 +7616,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7660,7 +7660,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7704,7 +7704,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7748,7 +7748,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7792,7 +7792,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7836,7 +7836,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7880,7 +7880,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7924,7 +7924,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -7968,7 +7968,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8012,7 +8012,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8056,7 +8056,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8100,51 +8100,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
-      "Staleness_Dias": 0
-    },
-    {
-      "Ticker": "NEAR-USD",
-      "Nombre": "NEAR-USD",
-      "Categoria": "Cazador Dips",
-      "Precio_Actual": 2.22,
-      "Probabilidad_Exito_%": 28.0,
-      "Veredicto_V2": "HOLD",
-      "Veredicto": "HOLD",
-      "Emoji": "⏳",
-      "Position_Sizing_Kelly_%": 0.0,
-      "Take_Profit_%": 14.24,
-      "Take_Profit_$": 2.54,
-      "Stop_Loss_%": 7.12,
-      "Stop_Loss_ATR_$": 2.06,
-      "TP_ATR": 2.0,
-      "Limite_Dias": 11,
-      "Umbral_Optimo_%": 60.0,
-      "Score_Streak": 0,
-      "Score_RSI_3": 31.6,
-      "CMF_20": -0.088,
-      "Gatillo_Precio": "Confirmado",
-      "Trii_Estado": "EN_SEGUIMIENTO",
-      "Trii_TP_USD": 2.54,
-      "Trii_SL_USD": 2.06,
-      "Trii_TimeStop_Dias": 4,
-      "Trii_RR_Ratio": 2.0,
-      "Drawdown_52W_%": -62.7,
-      "Dist_SMA50_%": -23.6,
-      "Drawdown_10W_%": -41.7,
-      "Drawdown_5W_%": -37.4,
-      "Beta_60D": 0.83,
-      "Kalman_Slope": -0.3845,
-      "GARCH_Regime": 0.79,
-      "RSI_2D": 56.6,
-      "RSI_14D": 34.3,
-      "ATR_%": 7.12,
-      "Dist_SMA200_%": -22.4,
-      "Tendencia_Sana": 0,
-      "FCF": "N/A",
-      "PE_Ratio": "N/A",
-      "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8188,7 +8144,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8232,7 +8188,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8276,7 +8232,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8320,7 +8276,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8364,7 +8320,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8408,7 +8364,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8452,7 +8408,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8496,7 +8452,7 @@
       "FCF": "$16.24B",
       "PE_Ratio": 7.2546067,
       "Beta": 0.571,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8540,7 +8496,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8584,7 +8540,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8628,7 +8584,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8672,7 +8628,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8716,7 +8672,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8760,7 +8716,7 @@
       "FCF": "N/A",
       "PE_Ratio": 10.958984,
       "Beta": 1.159,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8804,7 +8760,51 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
+      "Staleness_Dias": 0
+    },
+    {
+      "Ticker": "NEAR-USD",
+      "Nombre": "NEAR-USD",
+      "Categoria": "Cuchillos Cayendo",
+      "Precio_Actual": 2.26,
+      "Probabilidad_Exito_%": 26.8,
+      "Veredicto_V2": "HOLD",
+      "Veredicto": "HOLD",
+      "Emoji": "⏳",
+      "Position_Sizing_Kelly_%": 0.0,
+      "Take_Profit_%": 13.6,
+      "Take_Profit_$": 2.57,
+      "Stop_Loss_%": 6.8,
+      "Stop_Loss_ATR_$": 2.11,
+      "TP_ATR": 2.0,
+      "Limite_Dias": 11,
+      "Umbral_Optimo_%": 60.0,
+      "Score_Streak": 0,
+      "Score_RSI_3": 29.1,
+      "CMF_20": -0.064,
+      "Gatillo_Precio": "Confirmado",
+      "Trii_Estado": "EN_SEGUIMIENTO",
+      "Trii_TP_USD": 2.57,
+      "Trii_SL_USD": 2.11,
+      "Trii_TimeStop_Dias": 4,
+      "Trii_RR_Ratio": 2.0,
+      "Drawdown_52W_%": -62.1,
+      "Dist_SMA50_%": -22.3,
+      "Drawdown_10W_%": -40.7,
+      "Drawdown_5W_%": -36.3,
+      "Beta_60D": 0.83,
+      "Kalman_Slope": -0.0212,
+      "GARCH_Regime": 0.78,
+      "RSI_2D": 100.0,
+      "RSI_14D": 35.8,
+      "ATR_%": 6.8,
+      "Dist_SMA200_%": -21.1,
+      "Tendencia_Sana": 0,
+      "FCF": "N/A",
+      "PE_Ratio": "N/A",
+      "Beta": "N/A",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8848,7 +8848,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8892,7 +8892,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8936,7 +8936,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -8980,7 +8980,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9024,7 +9024,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9068,7 +9068,7 @@
       "FCF": "$2.99B",
       "PE_Ratio": 24.354385,
       "Beta": 1.057,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9112,7 +9112,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9156,7 +9156,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9200,7 +9200,7 @@
       "FCF": "N/A",
       "PE_Ratio": 24.038477,
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9244,7 +9244,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9288,7 +9288,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9332,7 +9332,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9376,7 +9376,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9420,7 +9420,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9464,7 +9464,7 @@
       "FCF": "$6.36B",
       "PE_Ratio": 12.534368,
       "Beta": 0.186,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9508,7 +9508,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9552,7 +9552,7 @@
       "FCF": "$9.52B",
       "PE_Ratio": 8.108082,
       "Beta": 0.717,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9596,7 +9596,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9640,7 +9640,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9684,7 +9684,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9728,7 +9728,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9772,7 +9772,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9816,7 +9816,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9860,7 +9860,7 @@
       "FCF": "$7.14B",
       "PE_Ratio": 10.136613,
       "Beta": 0.804,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9904,7 +9904,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9948,7 +9948,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -9992,7 +9992,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10036,7 +10036,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10080,7 +10080,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10124,7 +10124,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10168,7 +10168,7 @@
       "FCF": "$4.91B",
       "PE_Ratio": 11.70156,
       "Beta": 0.201,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10212,7 +10212,7 @@
       "FCF": "N/A",
       "PE_Ratio": 13.343354,
       "Beta": 1.231,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10256,7 +10256,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10300,7 +10300,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10344,7 +10344,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10388,7 +10388,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10432,7 +10432,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10476,7 +10476,7 @@
       "FCF": "$-2.57B",
       "PE_Ratio": 40.364117,
       "Beta": 1.393,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10520,7 +10520,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10564,7 +10564,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10608,7 +10608,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10652,7 +10652,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10696,7 +10696,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10740,7 +10740,7 @@
       "FCF": "$-68.84M",
       "PE_Ratio": 24.946667,
       "Beta": 1.125,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10784,7 +10784,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10828,7 +10828,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10872,7 +10872,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10916,7 +10916,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -10960,7 +10960,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11004,7 +11004,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11048,7 +11048,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11092,7 +11092,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11136,7 +11136,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11180,7 +11180,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11224,7 +11224,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11268,7 +11268,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11312,7 +11312,7 @@
       "FCF": "$26.50B",
       "PE_Ratio": 19.997147,
       "Beta": 0.557,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11356,7 +11356,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11400,7 +11400,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11444,7 +11444,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11488,7 +11488,7 @@
       "FCF": "$-576.12M",
       "PE_Ratio": 9.916667,
       "Beta": 1.348,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11532,7 +11532,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11576,7 +11576,7 @@
       "FCF": "$-3.54B",
       "PE_Ratio": 12.049673,
       "Beta": 0.764,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11620,7 +11620,7 @@
       "FCF": "$418.29M",
       "PE_Ratio": 13.916667,
       "Beta": 1.454,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11664,7 +11664,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11708,7 +11708,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11752,7 +11752,7 @@
       "FCF": "$2.46B",
       "PE_Ratio": 7.1060605,
       "Beta": 1.526,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11796,7 +11796,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11840,7 +11840,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11884,7 +11884,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11928,7 +11928,7 @@
       "FCF": "$3.30B",
       "PE_Ratio": 14.728395,
       "Beta": 0.02,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -11972,7 +11972,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12016,7 +12016,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12060,7 +12060,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12104,7 +12104,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12148,7 +12148,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12192,7 +12192,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12236,7 +12236,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12280,7 +12280,7 @@
       "FCF": "$15.82B",
       "PE_Ratio": 10.211112,
       "Beta": 0.392,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12324,7 +12324,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12368,7 +12368,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12412,7 +12412,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12456,7 +12456,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12500,7 +12500,7 @@
       "FCF": "$-416.42M",
       "PE_Ratio": 12.962963,
       "Beta": 0.644,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12544,7 +12544,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12588,7 +12588,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12632,7 +12632,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12676,7 +12676,7 @@
       "FCF": "$13.01B",
       "PE_Ratio": 38.710144,
       "Beta": 0.312,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12720,7 +12720,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12764,7 +12764,7 @@
       "FCF": "$28.32B",
       "PE_Ratio": 16.194136,
       "Beta": 0.193,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12808,7 +12808,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12852,7 +12852,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12896,7 +12896,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12940,7 +12940,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -12984,7 +12984,7 @@
       "FCF": "$10.68B",
       "PE_Ratio": 16.132921,
       "Beta": 0.364,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13028,7 +13028,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13072,7 +13072,7 @@
       "FCF": "$17.16B",
       "PE_Ratio": 13.963458,
       "Beta": 1.271,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13116,7 +13116,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13160,7 +13160,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13204,7 +13204,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13248,7 +13248,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13292,7 +13292,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13336,7 +13336,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13380,7 +13380,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13424,7 +13424,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13468,7 +13468,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13512,7 +13512,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13556,7 +13556,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13600,7 +13600,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13644,7 +13644,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13688,7 +13688,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13732,7 +13732,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13776,7 +13776,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13820,7 +13820,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13864,7 +13864,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13908,7 +13908,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13952,7 +13952,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -13996,7 +13996,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14040,7 +14040,7 @@
       "FCF": "N/A",
       "PE_Ratio": 13.066275,
       "Beta": 1.026,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14084,7 +14084,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14128,7 +14128,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14172,7 +14172,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14216,7 +14216,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14260,7 +14260,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14304,7 +14304,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14348,7 +14348,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14392,7 +14392,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14436,7 +14436,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14480,7 +14480,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14524,7 +14524,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14568,7 +14568,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14612,7 +14612,7 @@
       "FCF": "$1.94B",
       "PE_Ratio": 16.177708,
       "Beta": 1.311,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14656,7 +14656,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14700,7 +14700,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14744,7 +14744,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14788,7 +14788,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14832,7 +14832,7 @@
       "FCF": "$758.68M",
       "PE_Ratio": 19.383783,
       "Beta": 0.588,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14876,7 +14876,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14920,7 +14920,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -14964,7 +14964,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15008,7 +15008,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15052,7 +15052,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15096,7 +15096,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15140,7 +15140,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15184,7 +15184,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15228,7 +15228,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15272,7 +15272,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15316,7 +15316,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15360,7 +15360,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15404,7 +15404,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15448,7 +15448,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15492,7 +15492,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15536,7 +15536,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15580,7 +15580,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15624,7 +15624,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15668,7 +15668,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15712,7 +15712,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15756,7 +15756,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15800,7 +15800,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15844,7 +15844,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15888,7 +15888,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15932,7 +15932,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -15976,7 +15976,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16020,7 +16020,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16064,7 +16064,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16108,7 +16108,7 @@
       "FCF": "$2.44B",
       "PE_Ratio": 14.359091,
       "Beta": 0.883,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16152,7 +16152,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16196,7 +16196,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16240,7 +16240,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16284,7 +16284,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16328,7 +16328,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16372,7 +16372,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16416,7 +16416,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16460,7 +16460,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16504,7 +16504,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16548,7 +16548,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16592,7 +16592,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16636,7 +16636,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16680,7 +16680,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16724,7 +16724,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16768,7 +16768,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16812,7 +16812,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16856,7 +16856,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16900,7 +16900,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16944,7 +16944,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -16988,7 +16988,7 @@
       "FCF": "$1.83B",
       "PE_Ratio": 16.835094,
       "Beta": 0.682,
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17032,7 +17032,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17076,7 +17076,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17120,7 +17120,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17164,7 +17164,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17208,7 +17208,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17252,7 +17252,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17296,7 +17296,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17340,7 +17340,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17384,7 +17384,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17428,7 +17428,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17472,7 +17472,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17516,7 +17516,7 @@
       "FCF": "N/A",
       "PE_Ratio": 24.980766,
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17560,7 +17560,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17604,7 +17604,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17648,7 +17648,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17692,7 +17692,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17736,7 +17736,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17780,7 +17780,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17824,7 +17824,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17868,7 +17868,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17912,7 +17912,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -17956,7 +17956,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18000,7 +18000,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18044,7 +18044,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18088,7 +18088,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18132,7 +18132,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18176,7 +18176,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18220,7 +18220,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18264,7 +18264,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18308,7 +18308,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18352,7 +18352,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18396,7 +18396,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18440,7 +18440,7 @@
       "FCF": "N/A",
       "PE_Ratio": 10.8910475,
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18484,7 +18484,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18528,7 +18528,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18572,7 +18572,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18616,7 +18616,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18660,7 +18660,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18704,7 +18704,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18748,7 +18748,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18792,7 +18792,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18836,7 +18836,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18880,7 +18880,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18924,7 +18924,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -18968,7 +18968,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19012,7 +19012,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19056,7 +19056,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19100,7 +19100,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19144,7 +19144,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19188,7 +19188,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19232,7 +19232,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19276,7 +19276,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19320,7 +19320,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     },
     {
@@ -19364,7 +19364,7 @@
       "FCF": "N/A",
       "PE_Ratio": "N/A",
       "Beta": "N/A",
-      "Fecha_Ultimo_OHLCV": "2026-12-25",
+      "Fecha_Ultimo_OHLCV": "2026-12-26",
       "Staleness_Dias": 0
     }
   ]
